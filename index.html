@@ -79,7 +79,7 @@ h2 .en{font-family:'Noto Sans TC';font-size:.78rem;color:var(--dim);font-weight:
 footer{text-align:center;color:var(--dim);font-size:.74rem;margin-top:30px;line-height:1.9}
 footer a{color:var(--teal);text-decoration:none}
 </style>
-</head>
+<style>.tcmc-help>summary{cursor:pointer;font-size:.92rem;font-weight:600;line-height:1.4;padding:6px 0;list-style:none}.tcmc-help>summary::-webkit-details-marker{display:none}.tcmc-help>summary::after{content:" ▾"}.tcmc-help[open]>summary::after{content:" ▴"}.tcmc-help:not([open])>:not(summary){display:none}.tcmc-help>summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}</style></head>
 <body>
 <div class="wrap">
 
@@ -88,13 +88,15 @@ footer a{color:var(--teal);text-decoration:none}
   <div class="sub">開口唱練習 · 只動一個音,換一個調式 · Move one note, change the mode</div>
 </header>
 
-<div class="card explain">
+<div class="card explain"><details class="tcmc-help"><summary>說明：練習背景 / About the practice</summary>
+
   <h2>這是什麼?<span class="en">WHAT IS THIS</span></h2>
   <p>全曲 <b>3 組、32 小節</b>。每一組先唱<b>來源音階</b>,再<b>只改一個音</b>(金色)。前兩組最後用新調式自己的首調唱名再唱一次;第三組的新首調唱名和變身列相同,不重唱。例如大調的 mi 降半音變成 <b>me</b>,音階就變成旋律小調;下一行改用旋律小調的首調唱名 la ti do re mi fi si la 再唱。</p>
   <p>唱名採<b>首調(母大調)唱法</b>:每個調式都用它的母大調唱名,例如 Dorian 唱 re mi fa sol la ti do re,也就是 2 3 4 5 6 7 1 2。只有被改動的音換成變化唱名 me、di、si。第 7 度永遠是 ti;si 只代表升高的 sol(5♯)。數字上方的點表示高八度,右側的 ♭ ♯ 表示降半音、升半音。</p>
   <p class="en">There are 3 groups and 32 bars. Each group first sings a source scale, then the same scale with exactly one note changed (in gold). The first two groups then re-sing the new mode in its own parent-major syllables; in the third group the re-read row is identical to the changed row, so it is not sung twice. For example, lowering mi of the major scale gives me, and the scale becomes melodic minor; the next row re-sings it as la ti do re mi fi si la.</p>
   <p class="en">The solfege is parent-major (movable-do): every mode uses the syllables of its parent major scale, so Dorian is re mi fa sol la ti do re = 2 3 4 5 6 7 1 2. Only the changed note switches to an altered syllable: me, di or si. Degree 7 is always ti; si means only raised sol (5♯). A dot above a number means the octave above; ♭ and ♯ mean a semitone lower and higher.</p>
-</div>
+
+</details></div>
 
 <div class="card">
   <h2>練習<span class="en">PRACTICE</span></h2>
@@ -113,11 +115,13 @@ footer a{color:var(--teal);text-decoration:none}
 
 <div id="modes"></div>
 
-<div class="card explain">
+<div class="card explain"><details class="tcmc-help"><summary>說明：怎麼練 / How to practise</summary>
+
   <h2>怎麼練<span class="en">HOW TO PRACTISE</span></h2>
   <p>先聽一遍,第二遍開始跟著唱。注意金色那個唱名:來源音階唱到它的位置時,下一行就換成變化唱名,聽出這一個音的差別,就聽出調式的差別。前兩組最後一行用新調式自己的唱名唱,對比會很明顯。3 組唱完,換一個起始音再來。</p>
   <p class="en">Listen once, then sing along. Watch the gold syllable: where the source scale has the old note, the next row has the altered one. Hearing that one note is hearing the mode change. In the first two groups the last row re-sings the new mode in its own syllables, and the contrast is obvious. After all 3 groups, pick a new starting note and go again.</p>
-</div>
+
+</details></div>
 
 <footer>
   調式練習 · 一音變身 One-Note Change - 測試版 Test build<br>
